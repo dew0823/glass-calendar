@@ -4,7 +4,7 @@ A translucent desktop calendar widget for Windows 10/11, with events, reminders 
 
 [English](#english) | [한국어](#한국어) | [日本語](#日本語) | [简体中文](#简体中文) | [**Download**](../../releases)
 
-![Glass Calendar in English](images/english.png)
+![Glass Calendar in English](images/en.png)
 
 ## English
 
@@ -18,6 +18,10 @@ A translucent desktop calendar widget for Windows 10/11, with events, reminders 
 - **Languages:** English, Korean, Japanese and Simplified Chinese
 - **Looks:** three themes, adjustable transparency and text size
 - **Private:** events stay on your PC. No account, no network access
+
+| Events | Settings |
+|---|---|
+| ![Events](images/en-event.png) | ![Settings](images/en-settings.png) |
 
 **Install:** download `GlassCalendar-Setup-0.2.0.exe` from [Releases](../../releases) and run it. It is for 64-bit Windows 10/11 (tested on Windows 11) and needs no administrator rights. The installer is not code-signed yet, so SmartScreen may show a warning. If the file came from this page, choose **More info → Run anyway**.
 
@@ -89,11 +93,17 @@ d1c4317aaee5c6347958f8c4a61dd6a346fc9e1d431af82c9d62ae238b041a8d
 
 **グラスカレンダー**は、Windows のデスクトップに置ける半透明のカレンダーです。いつもほかのウィンドウの後ろにあり、作業のじゃまをしません。
 
+![日本語のグラスカレンダー](images/ja.png)
+
 - 日付をクリックして予定を追加。色分け、繰り返し（毎日・毎週・毎月・毎年）、Windows の通知に対応
 - 日本を含む 21 の国と地域の祝日を 2035 年まで表示（将来の日付には予測が含まれます）
 - 日本語・英語・韓国語・中国語（簡体字）に対応
 - 3 種類のテーマ、透明度と文字サイズの調整
 - 予定はこの PC だけに保存されます。アカウント登録もインターネット接続も不要です
+
+| 予定 | 設定 |
+|---|---|
+| ![予定](images/ja-event.png) | ![設定](images/ja-settings.png) |
 
 **インストール:** [Releases](../../releases) から `GlassCalendar-Setup-0.2.0.exe` をダウンロードして実行してください。64 ビット版 Windows 10/11 用です（Windows 11 で確認済み）。まだコード署名がないため、警告が表示されることがあります。
 
@@ -105,11 +115,17 @@ d1c4317aaee5c6347958f8c4a61dd6a346fc9e1d431af82c9d62ae238b041a8d
 
 **玻璃日历**是一款放在 Windows 桌面上的半透明日历。它始终位于其他窗口后面，不会妨碍您的工作。
 
+![简体中文版玻璃日历](images/zh.png)
+
 - 点击日期即可添加日程，支持颜色、重复（每天、每周、每月、每年）和 Windows 通知提醒
 - 显示包括中国在内的 21 个国家和地区的公共假日，直至 2035 年（部分未来日期为预估）
 - 支持简体中文、英语、韩语和日语
 - 三种主题，可调节透明度和文字大小
 - 日程仅保存在您的电脑上，无需注册账号，也不会联网
+
+| 日程 | 设置 |
+|---|---|
+| ![日程](images/zh-event.png) | ![设置](images/zh-settings.png) |
 
 **安装：** 从 [Releases](../../releases) 下载 `GlassCalendar-Setup-0.2.0.exe` 并运行。适用于 64 位 Windows 10/11（已在 Windows 11 上测试）。安装程序尚未进行代码签名，因此可能会出现安全提示。
 

@@ -1,12 +1,40 @@
-# 글라스 캘린더
+# Glass Calendar · 글라스 캘린더 · グラスカレンダー · 玻璃日历
 
+A translucent desktop calendar widget for Windows 10/11, with events, reminders and public holidays for 21 countries and regions.
+
+[English](#english) | [한국어](#한국어) | [日本語](#日本語) | [简体中文](#简体中文) | [**Download**](../../releases)
+
+![Glass Calendar in English](images/english.png)
+
+## English
+
+**Glass Calendar** is a monthly calendar that sits on your Windows desktop, behind your other windows. Click a day, type an event, and you're done.
+
+> This is a **beta** (0.2.0). Please share problems and ideas in [Issues](../../issues).
+
+- **Events:** colors and daily, weekly, monthly or yearly repeats. Type `15:00 Dentist` and the time is picked up for you
+- **Reminders:** Windows notifications from on time to one day before, while the calendar is running
+- **Public holidays:** 21 countries and regions through 2035, including the US, UK, Canada, Australia, Japan, China and Korea. Some future dates are estimates; state and regional holidays are not included
+- **Languages:** English, Korean, Japanese and Simplified Chinese
+- **Looks:** three themes, adjustable transparency and text size
+- **Private:** events stay on your PC. No account, no network access
+
+**Install:** download `GlassCalendar-Setup-0.2.0.exe` from [Releases](../../releases) and run it. It is for 64-bit Windows 10/11 (tested on Windows 11) and needs no administrator rights. The installer is not code-signed yet, so SmartScreen may show a warning. If the file came from this page, choose **More info → Run anyway**.
+
+The app follows your Windows language on first run; you can change it in Settings. Translations have not been reviewed by native speakers yet, so corrections are welcome.
+
+Free for personal use. Resale and modified redistribution are not allowed. See [LICENSE](LICENSE.txt).
+
+---
+
+## 한국어
 바탕화면에 떠 있는 유리 느낌 달력이에요. 날짜를 눌러 일정을 적으면 끝이고, 다른 창을 가리지 않아요.
 
 ![다크 유리 테마](images/dark.png)
 
 > 지금은 **테스트 버전**(0.2.0)이에요. 써 보고 불편한 점이나 바라는 점을 [Issues](../../issues)에 남겨 주세요.
 
-## 이런 게 돼요
+### 이런 게 돼요
 
 - **바탕화면 달력:** 늘 다른 창 뒤에 머물러요. 크기와 위치를 바꾸고 고정할 수 있어요.
 - **일정:** `15:00 치과`처럼 쓰면 시간을 알아서 나눠요. 색과 반복(매일·매주·매월·매년)도 정할 수 있어요.
@@ -24,7 +52,7 @@
 |---|---|
 | ![일정 창](images/event.png) | ![설정 창](images/settings.png) |
 
-## 설치
+### 설치
 
 1. [Releases](../../releases)에서 `GlassCalendar-Setup-0.2.0.exe`를 내려받아 실행하세요.
 2. "Windows의 PC 보호" 창이 뜰 수 있어요. 아직 유료 서명을 하지 않은 프로그램이라 나오는 안내예요. 이 페이지에서 받은 파일이 맞다면 **추가 정보 → 실행**을 누르세요.
@@ -38,37 +66,51 @@
 d1c4317aaee5c6347958f8c4a61dd6a346fc9e1d431af82c9d62ae238b041a8d
 ```
 
-## 사용법
+### 사용법
 
 - **일정 추가:** 날짜 칸을 누르세요.
 - **달 넘기기:** 위쪽 화살표를 누르거나 달력 위에서 마우스 휠을 굴리세요.
 - **옮기기:** 위쪽 제목 부분을 끌어 옮기고, 가장자리를 끌어 크기를 바꾸세요. 다 맞췄으면 **고정**을 누르세요.
 - **숨기기·종료:** 작업 표시줄 오른쪽의 달력 아이콘을 오른쪽 클릭하세요.
 
-## 내 일정은 어디에 저장되나요?
+### 내 일정은 어디에 저장되나요?
 
 이 PC의 `%APPDATA%\GlassCalendar` 폴더에만 저장돼요. 인터넷으로 아무것도 보내지 않고, 회원 가입도 없어요.
 
 삭제는 **윈도우 설정 → 앱**에서 할 수 있어요. 이때 일정을 남길지 함께 지울지 물어봐요.
 
-## 사용 조건
+### 사용 조건
 
 개인은 무료로 쓸 수 있어요. 팔거나, 고쳐서 다시 배포하는 것은 안 돼요. 자세한 내용은 [LICENSE](LICENSE.txt)를, 함께 쓰인 공개 소프트웨어는 [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.txt)를 봐 주세요.
 
 ---
 
-## English
+## 日本語
 
-**Glass Calendar** is a translucent monthly calendar that sits on your Windows desktop, behind your other windows.
+**グラスカレンダー**は、Windows のデスクトップに置ける半透明のカレンダーです。いつもほかのウィンドウの後ろにあり、作業のじゃまをしません。
 
-![Glass Calendar in English](images/english.png)
+- 日付をクリックして予定を追加。色分け、繰り返し（毎日・毎週・毎月・毎年）、Windows の通知に対応
+- 日本を含む 21 の国と地域の祝日を 2035 年まで表示（将来の日付には予測が含まれます）
+- 日本語・英語・韓国語・中国語（簡体字）に対応
+- 3 種類のテーマ、透明度と文字サイズの調整
+- 予定はこの PC だけに保存されます。アカウント登録もインターネット接続も不要です
 
-- Click a day to add events, with colors, repeats and Windows notifications
-- English, Korean, Japanese and Simplified Chinese
-- National public holidays for 21 countries and regions through 2035, including the US, UK, Canada, Australia, Japan, China and Korea. Some future dates are estimates; state and regional holidays are not included
-- Three themes, adjustable transparency and text size
-- Events stay on your PC. No account, no network access
+**インストール:** [Releases](../../releases) から `GlassCalendar-Setup-0.2.0.exe` をダウンロードして実行してください。64 ビット版 Windows 10/11 用です（Windows 11 で確認済み）。まだコード署名がないため、警告が表示されることがあります。
 
-Download the installer from [Releases](../../releases). It is for 64-bit Windows 10/11 (tested on Windows 11). The installer is not code-signed yet, so SmartScreen may show a warning. The app follows your Windows language on first run; you can change it in Settings. Translations have not been reviewed by native speakers yet, so corrections are welcome in [Issues](../../issues).
+ベータ版です。不具合やご要望、不自然な翻訳は [Issues](../../issues) でお知らせください。個人利用は無料です。販売や、改変したものの再配布はできません（[LICENSE](LICENSE.txt)）。
 
-Free for personal use. Resale and modified redistribution are not allowed. See [LICENSE](LICENSE.txt).
+---
+
+## 简体中文
+
+**玻璃日历**是一款放在 Windows 桌面上的半透明日历。它始终位于其他窗口后面，不会妨碍您的工作。
+
+- 点击日期即可添加日程，支持颜色、重复（每天、每周、每月、每年）和 Windows 通知提醒
+- 显示包括中国在内的 21 个国家和地区的公共假日，直至 2035 年（部分未来日期为预估）
+- 支持简体中文、英语、韩语和日语
+- 三种主题，可调节透明度和文字大小
+- 日程仅保存在您的电脑上，无需注册账号，也不会联网
+
+**安装：** 从 [Releases](../../releases) 下载 `GlassCalendar-Setup-0.2.0.exe` 并运行。适用于 64 位 Windows 10/11（已在 Windows 11 上测试）。安装程序尚未进行代码签名，因此可能会出现安全提示。
+
+目前为测试版。如有问题、建议或翻译错误，请在 [Issues](../../issues) 中告诉我们。个人使用免费，禁止出售或修改后再分发（[LICENSE](LICENSE.txt)）。
